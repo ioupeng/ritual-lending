@@ -1,0 +1,276 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+/* Pixel grid background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0A1628;
+  background-image:
+    linear-gradient(rgba(0, 188, 212, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 188, 212, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+  font-family: 'VT323', monospace;
+  color: #e0d4ff;
+  image-rendering: pixelated;
+  -ms-interpolation-mode: nearest-neighbor;
+}
+
+/* Retro window frame */
+.retro-window {
+  border: 3px solid #000;
+  box-shadow: 6px 6px 0px 0px rgba(0,0,0,0.6);
+  background: #1A0A2E;
+  position: relative;
+}
+
+.retro-window-title {
+  background: linear-gradient(90deg, #7B2D8E, #9B59B6);
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid #000;
+}
+
+.retro-window-title-text {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #FFF;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.retro-window-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.retro-window-controls button {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  line-height: 1;
+  cursor: pointer;
+  background: #e0d4ff;
+  color: #000;
+}
+
+.retro-window-body {
+  padding: 12px;
+}
+
+/* Pixel button */
+.btn-pixel {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,0.6);
+  cursor: pointer;
+  transition: all 0.05s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  image-rendering: pixelated;
+}
+
+.btn-pixel:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0px 0px rgba(0,0,0,0.6);
+}
+
+.btn-pixel:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px 0px 0px rgba(0,0,0,0.6);
+}
+
+.btn-pixel:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,0.3);
+}
+
+.btn-purple {
+  background: #7B2D8E;
+  color: #FFF;
+}
+.btn-purple:hover {
+  background: #9B59B6;
+}
+
+.btn-orange {
+  background: #FF6B35;
+  color: #FFF;
+}
+.btn-orange:hover {
+  background: #FF8C42;
+}
+
+.btn-green {
+  background: #2ECC71;
+  color: #FFF;
+}
+.btn-green:hover {
+  background: #58D68D;
+}
+
+.btn-pink {
+  background: #FF1493;
+  color: #FFF;
+}
+.btn-pink:hover {
+  background: #FF69B4;
+}
+
+/* Pixel input */
+.input-pixel {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  border: 3px solid #000;
+  background: #2D1B4E;
+  color: #FFF;
+  padding: 10px 12px;
+  text-align: center;
+  outline: none;
+  box-shadow: inset 2px 2px 0px 0px rgba(0,0,0,0.4);
+}
+
+.input-pixel:focus {
+  border-color: #FF6B35;
+  box-shadow: inset 2px 2px 0px 0px rgba(0,0,0,0.4), 0 0 0 2px rgba(255,107,53,0.3);
+}
+
+.input-pixel::placeholder {
+  color: #6B5B8A;
+  font-family: 'VT323', monospace;
+  font-size: 14px;
+}
+
+/* Tab button */
+.tab-pixel {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  border: 3px solid #000;
+  cursor: pointer;
+  padding: 8px 12px;
+  text-transform: uppercase;
+  transition: all 0.05s;
+}
+
+.tab-pixel-active {
+  background: #7B2D8E;
+  color: #FFF;
+  box-shadow: 3px 3px 0px 0px rgba(0,0,0,0.6);
+}
+
+.tab-pixel-inactive {
+  background: #2D1B4E;
+  color: #8A7BB5;
+  box-shadow: 2px 2px 0px 0px rgba(0,0,0,0.3);
+}
+
+.tab-pixel-inactive:hover {
+  background: #3D2B5E;
+  color: #B8A8E0;
+}
+
+/* Stat card */
+.stat-card {
+  border: 3px solid #000;
+  background: #1A0A2E;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,0.6);
+  padding: 10px;
+}
+
+.stat-card-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: #FF69B4;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.stat-card-value {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #FFF;
+  word-break: break-all;
+}
+
+/* Pixel grid lines */
+.pixel-divider {
+  height: 3px;
+  background: #000;
+  margin: 8px 0;
+}
+
+/* Retro scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #2D1B4E;
+  border: 2px solid #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #7B2D8E;
+  border: 2px solid #000;
+}
+
+/* Tooltip pixel style */
+.pixel-tag {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  background: #FFD700;
+  color: #000;
+  border: 2px solid #000;
+  padding: 2px 6px;
+  display: inline-block;
+}
+
+/* Desktop icon style */
+.desktop-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 6px;
+  border: 2px solid transparent;
+}
+.desktop-icon:hover {
+  background: rgba(123, 45, 142, 0.3);
+  border-color: #7B2D8E;
+}
+.desktop-icon-label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: #FFF;
+  text-align: center;
+  text-transform: lowercase;
+  background: rgba(0,0,0,0.5);
+  padding: 1px 4px;
+}
+
+/* Responsive pixel adjustments */
+@media (max-width: 768px) {
+  .retro-window-title-text {
+    font-size: 7px;
+  }
+  .stat-card-value {
+    font-size: 8px;
+  }
+  .btn-pixel {
+    font-size: 7px;
+  }
+  .stat-card-title {
+    font-size: 6px;
+  }
+}
